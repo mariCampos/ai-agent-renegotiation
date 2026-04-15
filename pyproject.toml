@@ -1,0 +1,15 @@
+[project]
+name = "ai-agent-renegotiation"
+version = "0.1.0"
+description = "Agent to help debs renegotiation for study purpose"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.13",
+    "dotenv>=0.9.9",
+    "langchain-anthropic>=1.4.0",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

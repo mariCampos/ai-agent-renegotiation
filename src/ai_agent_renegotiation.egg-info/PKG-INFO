@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: ai-agent-renegotiation
+Version: 0.1.0
+Summary: Agent to help debs renegotiation for study purpose
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: langchain>=1.2.13
+Requires-Dist: dotenv>=0.9.9
+Requires-Dist: langchain-anthropic>=1.4.0
+
+# AI AGENT RENEGOTIATION
+
+Study example using langchain. Applying mocked data to simulate renegotiation of debts.

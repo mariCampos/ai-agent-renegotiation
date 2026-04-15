@@ -1,0 +1,8 @@
+id,customer_id,name,product,outstading_balance,start,days_late,status
+3f7a1b2c-4d5e-6f7a-8b9c-0d1e2f3a4b5c,c1a2b3d4-e5f6-7890-abcd-ef1234567890,Home Renovation,lending,15000.00,2024-01-15,120,overdue
+4e8b2c3d-5e6f-7a8b-9c0d-1e2f3a4b5c6d,c1a2b3d4-e5f6-7890-abcd-ef1234567890,Travel,credit-card,3200.00,2024-06-01,45,overdue
+5f9c3d4e-6f7a-8b9c-0d1e-2f3a4b5c6d7e,d2b3c4e5-f6a7-8901-bcde-f12345678901,English Course,lending,2500.00,2024-03-10,90,overdue
+6a0d4e5f-7a8b-9c0d-1e2f-3a4b5c6d7e8f,d2b3c4e5-f6a7-8901-bcde-f12345678901,Credit Card Bill,credit-card,8700.00,2023-11-20,180,overdue
+7b1e5f6a-8b9c-0d1e-2f3a-4b5c6d7e8f9a,e3c4d5f6-a7b8-9012-cdef-123456789012,Graduation,lending,12000.00,2024-02-28,60,overdue
+8c2f6a7b-9c0d-1e2f-3a4b-5c6d7e8f9a0b,e3c4d5f6-a7b8-9012-cdef-123456789012,Marriage,lending,25000.00,2023-09-05,210,overdue
+9d3a7b8c-0d1e-2f3a-4b5c-6d7e8f9a0b1c,f4d5e6f7-b8c9-0123-defa-234567890123,Forniture,credit-card,4800.00,2024-05-12,30,overdue
