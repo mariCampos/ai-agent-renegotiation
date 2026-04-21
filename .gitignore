@@ -1,2 +1,12 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
 .venv
+.env
 .DS_Store
+
+.langraph_api
